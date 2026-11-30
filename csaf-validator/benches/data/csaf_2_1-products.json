@@ -1,0 +1,3418 @@
+{
+  "$schema": "https://docs.oasis-open.org/csaf/csaf/v2.1/schema/csaf.json",
+  "document": {
+    "category": "csaf_security_advisory",
+    "csaf_version": "2.1",
+    "distribution": {
+      "tlp": {
+        "label": "CLEAR"
+      }
+    },
+    "publisher": {
+      "category": "other",
+      "name": "CSAF-RS Test Files",
+      "namespace": "https://github.com/csaf-rs/csaf/tree/main/type-generator/assets/tests"
+    },
+    "title": "Benchmark document with 300 products and 25 product paths",
+    "tracking": {
+      "current_release_date": "2024-01-24T10:00:00.000Z",
+      "id": "CSAF-RS_CSAF-CSAF_2_1-BENCH",
+      "initial_release_date": "2024-01-24T10:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2024-01-24T10:00:00.000Z",
+          "number": "1",
+          "summary": "Initial version."
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "product_tree": {
+    "branches": [
+      {
+        "category": "vendor",
+        "name": "Vendor 1",
+        "branches": [
+          {
+            "category": "product_family",
+            "name": "Family 1.1",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 1.1.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "1.0",
+                    "product": {
+                      "name": "Product 1.1.1 1.0",
+                      "product_id": "CSAFPID-0001"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "2.0",
+                    "product": {
+                      "name": "Product 1.1.1 2.0",
+                      "product_id": "CSAFPID-0002"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "3.0",
+                    "product": {
+                      "name": "Product 1.1.1 3.0",
+                      "product_id": "CSAFPID-0003"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "4.0",
+                    "product": {
+                      "name": "Product 1.1.1 4.0",
+                      "product_id": "CSAFPID-0004"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "5.0",
+                    "product": {
+                      "name": "Product 1.1.1 5.0",
+                      "product_id": "CSAFPID-0005"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 1.1.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "6.0",
+                    "product": {
+                      "name": "Product 1.1.2 6.0",
+                      "product_id": "CSAFPID-0006"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "7.0",
+                    "product": {
+                      "name": "Product 1.1.2 7.0",
+                      "product_id": "CSAFPID-0007"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "8.0",
+                    "product": {
+                      "name": "Product 1.1.2 8.0",
+                      "product_id": "CSAFPID-0008"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "9.0",
+                    "product": {
+                      "name": "Product 1.1.2 9.0",
+                      "product_id": "CSAFPID-0009"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "10.0",
+                    "product": {
+                      "name": "Product 1.1.2 10.0",
+                      "product_id": "CSAFPID-0010"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 1.1.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "11.0",
+                    "product": {
+                      "name": "Product 1.1.3 11.0",
+                      "product_id": "CSAFPID-0011"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "12.0",
+                    "product": {
+                      "name": "Product 1.1.3 12.0",
+                      "product_id": "CSAFPID-0012"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "13.0",
+                    "product": {
+                      "name": "Product 1.1.3 13.0",
+                      "product_id": "CSAFPID-0013"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "14.0",
+                    "product": {
+                      "name": "Product 1.1.3 14.0",
+                      "product_id": "CSAFPID-0014"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "15.0",
+                    "product": {
+                      "name": "Product 1.1.3 15.0",
+                      "product_id": "CSAFPID-0015"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 1.2",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 1.2.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "16.0",
+                    "product": {
+                      "name": "Product 1.2.1 16.0",
+                      "product_id": "CSAFPID-0016"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "17.0",
+                    "product": {
+                      "name": "Product 1.2.1 17.0",
+                      "product_id": "CSAFPID-0017"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "18.0",
+                    "product": {
+                      "name": "Product 1.2.1 18.0",
+                      "product_id": "CSAFPID-0018"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "19.0",
+                    "product": {
+                      "name": "Product 1.2.1 19.0",
+                      "product_id": "CSAFPID-0019"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "20.0",
+                    "product": {
+                      "name": "Product 1.2.1 20.0",
+                      "product_id": "CSAFPID-0020"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 1.2.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "21.0",
+                    "product": {
+                      "name": "Product 1.2.2 21.0",
+                      "product_id": "CSAFPID-0021"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "22.0",
+                    "product": {
+                      "name": "Product 1.2.2 22.0",
+                      "product_id": "CSAFPID-0022"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "23.0",
+                    "product": {
+                      "name": "Product 1.2.2 23.0",
+                      "product_id": "CSAFPID-0023"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "24.0",
+                    "product": {
+                      "name": "Product 1.2.2 24.0",
+                      "product_id": "CSAFPID-0024"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "25.0",
+                    "product": {
+                      "name": "Product 1.2.2 25.0",
+                      "product_id": "CSAFPID-0025"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 1.2.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "26.0",
+                    "product": {
+                      "name": "Product 1.2.3 26.0",
+                      "product_id": "CSAFPID-0026"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "27.0",
+                    "product": {
+                      "name": "Product 1.2.3 27.0",
+                      "product_id": "CSAFPID-0027"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "28.0",
+                    "product": {
+                      "name": "Product 1.2.3 28.0",
+                      "product_id": "CSAFPID-0028"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "29.0",
+                    "product": {
+                      "name": "Product 1.2.3 29.0",
+                      "product_id": "CSAFPID-0029"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "30.0",
+                    "product": {
+                      "name": "Product 1.2.3 30.0",
+                      "product_id": "CSAFPID-0030"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 1.3",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 1.3.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "31.0",
+                    "product": {
+                      "name": "Product 1.3.1 31.0",
+                      "product_id": "CSAFPID-0031"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "32.0",
+                    "product": {
+                      "name": "Product 1.3.1 32.0",
+                      "product_id": "CSAFPID-0032"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "33.0",
+                    "product": {
+                      "name": "Product 1.3.1 33.0",
+                      "product_id": "CSAFPID-0033"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "34.0",
+                    "product": {
+                      "name": "Product 1.3.1 34.0",
+                      "product_id": "CSAFPID-0034"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "35.0",
+                    "product": {
+                      "name": "Product 1.3.1 35.0",
+                      "product_id": "CSAFPID-0035"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 1.3.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "36.0",
+                    "product": {
+                      "name": "Product 1.3.2 36.0",
+                      "product_id": "CSAFPID-0036"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "37.0",
+                    "product": {
+                      "name": "Product 1.3.2 37.0",
+                      "product_id": "CSAFPID-0037"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "38.0",
+                    "product": {
+                      "name": "Product 1.3.2 38.0",
+                      "product_id": "CSAFPID-0038"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "39.0",
+                    "product": {
+                      "name": "Product 1.3.2 39.0",
+                      "product_id": "CSAFPID-0039"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "40.0",
+                    "product": {
+                      "name": "Product 1.3.2 40.0",
+                      "product_id": "CSAFPID-0040"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 1.3.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "41.0",
+                    "product": {
+                      "name": "Product 1.3.3 41.0",
+                      "product_id": "CSAFPID-0041"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "42.0",
+                    "product": {
+                      "name": "Product 1.3.3 42.0",
+                      "product_id": "CSAFPID-0042"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "43.0",
+                    "product": {
+                      "name": "Product 1.3.3 43.0",
+                      "product_id": "CSAFPID-0043"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "44.0",
+                    "product": {
+                      "name": "Product 1.3.3 44.0",
+                      "product_id": "CSAFPID-0044"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "45.0",
+                    "product": {
+                      "name": "Product 1.3.3 45.0",
+                      "product_id": "CSAFPID-0045"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 1.4",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 1.4.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "46.0",
+                    "product": {
+                      "name": "Product 1.4.1 46.0",
+                      "product_id": "CSAFPID-0046"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "47.0",
+                    "product": {
+                      "name": "Product 1.4.1 47.0",
+                      "product_id": "CSAFPID-0047"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "48.0",
+                    "product": {
+                      "name": "Product 1.4.1 48.0",
+                      "product_id": "CSAFPID-0048"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "49.0",
+                    "product": {
+                      "name": "Product 1.4.1 49.0",
+                      "product_id": "CSAFPID-0049"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "50.0",
+                    "product": {
+                      "name": "Product 1.4.1 50.0",
+                      "product_id": "CSAFPID-0050"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 1.4.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "51.0",
+                    "product": {
+                      "name": "Product 1.4.2 51.0",
+                      "product_id": "CSAFPID-0051"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "52.0",
+                    "product": {
+                      "name": "Product 1.4.2 52.0",
+                      "product_id": "CSAFPID-0052"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "53.0",
+                    "product": {
+                      "name": "Product 1.4.2 53.0",
+                      "product_id": "CSAFPID-0053"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "54.0",
+                    "product": {
+                      "name": "Product 1.4.2 54.0",
+                      "product_id": "CSAFPID-0054"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "55.0",
+                    "product": {
+                      "name": "Product 1.4.2 55.0",
+                      "product_id": "CSAFPID-0055"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 1.4.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "56.0",
+                    "product": {
+                      "name": "Product 1.4.3 56.0",
+                      "product_id": "CSAFPID-0056"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "57.0",
+                    "product": {
+                      "name": "Product 1.4.3 57.0",
+                      "product_id": "CSAFPID-0057"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "58.0",
+                    "product": {
+                      "name": "Product 1.4.3 58.0",
+                      "product_id": "CSAFPID-0058"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "59.0",
+                    "product": {
+                      "name": "Product 1.4.3 59.0",
+                      "product_id": "CSAFPID-0059"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "60.0",
+                    "product": {
+                      "name": "Product 1.4.3 60.0",
+                      "product_id": "CSAFPID-0060"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "vendor",
+        "name": "Vendor 2",
+        "branches": [
+          {
+            "category": "product_family",
+            "name": "Family 2.1",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 2.1.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "61.0",
+                    "product": {
+                      "name": "Product 2.1.1 61.0",
+                      "product_id": "CSAFPID-0061"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "62.0",
+                    "product": {
+                      "name": "Product 2.1.1 62.0",
+                      "product_id": "CSAFPID-0062"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "63.0",
+                    "product": {
+                      "name": "Product 2.1.1 63.0",
+                      "product_id": "CSAFPID-0063"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "64.0",
+                    "product": {
+                      "name": "Product 2.1.1 64.0",
+                      "product_id": "CSAFPID-0064"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "65.0",
+                    "product": {
+                      "name": "Product 2.1.1 65.0",
+                      "product_id": "CSAFPID-0065"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 2.1.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "66.0",
+                    "product": {
+                      "name": "Product 2.1.2 66.0",
+                      "product_id": "CSAFPID-0066"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "67.0",
+                    "product": {
+                      "name": "Product 2.1.2 67.0",
+                      "product_id": "CSAFPID-0067"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "68.0",
+                    "product": {
+                      "name": "Product 2.1.2 68.0",
+                      "product_id": "CSAFPID-0068"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "69.0",
+                    "product": {
+                      "name": "Product 2.1.2 69.0",
+                      "product_id": "CSAFPID-0069"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "70.0",
+                    "product": {
+                      "name": "Product 2.1.2 70.0",
+                      "product_id": "CSAFPID-0070"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 2.1.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "71.0",
+                    "product": {
+                      "name": "Product 2.1.3 71.0",
+                      "product_id": "CSAFPID-0071"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "72.0",
+                    "product": {
+                      "name": "Product 2.1.3 72.0",
+                      "product_id": "CSAFPID-0072"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "73.0",
+                    "product": {
+                      "name": "Product 2.1.3 73.0",
+                      "product_id": "CSAFPID-0073"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "74.0",
+                    "product": {
+                      "name": "Product 2.1.3 74.0",
+                      "product_id": "CSAFPID-0074"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "75.0",
+                    "product": {
+                      "name": "Product 2.1.3 75.0",
+                      "product_id": "CSAFPID-0075"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 2.2",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 2.2.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "76.0",
+                    "product": {
+                      "name": "Product 2.2.1 76.0",
+                      "product_id": "CSAFPID-0076"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "77.0",
+                    "product": {
+                      "name": "Product 2.2.1 77.0",
+                      "product_id": "CSAFPID-0077"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "78.0",
+                    "product": {
+                      "name": "Product 2.2.1 78.0",
+                      "product_id": "CSAFPID-0078"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "79.0",
+                    "product": {
+                      "name": "Product 2.2.1 79.0",
+                      "product_id": "CSAFPID-0079"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "80.0",
+                    "product": {
+                      "name": "Product 2.2.1 80.0",
+                      "product_id": "CSAFPID-0080"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 2.2.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "81.0",
+                    "product": {
+                      "name": "Product 2.2.2 81.0",
+                      "product_id": "CSAFPID-0081"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "82.0",
+                    "product": {
+                      "name": "Product 2.2.2 82.0",
+                      "product_id": "CSAFPID-0082"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "83.0",
+                    "product": {
+                      "name": "Product 2.2.2 83.0",
+                      "product_id": "CSAFPID-0083"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "84.0",
+                    "product": {
+                      "name": "Product 2.2.2 84.0",
+                      "product_id": "CSAFPID-0084"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "85.0",
+                    "product": {
+                      "name": "Product 2.2.2 85.0",
+                      "product_id": "CSAFPID-0085"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 2.2.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "86.0",
+                    "product": {
+                      "name": "Product 2.2.3 86.0",
+                      "product_id": "CSAFPID-0086"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "87.0",
+                    "product": {
+                      "name": "Product 2.2.3 87.0",
+                      "product_id": "CSAFPID-0087"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "88.0",
+                    "product": {
+                      "name": "Product 2.2.3 88.0",
+                      "product_id": "CSAFPID-0088"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "89.0",
+                    "product": {
+                      "name": "Product 2.2.3 89.0",
+                      "product_id": "CSAFPID-0089"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "90.0",
+                    "product": {
+                      "name": "Product 2.2.3 90.0",
+                      "product_id": "CSAFPID-0090"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 2.3",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 2.3.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "91.0",
+                    "product": {
+                      "name": "Product 2.3.1 91.0",
+                      "product_id": "CSAFPID-0091"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "92.0",
+                    "product": {
+                      "name": "Product 2.3.1 92.0",
+                      "product_id": "CSAFPID-0092"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "93.0",
+                    "product": {
+                      "name": "Product 2.3.1 93.0",
+                      "product_id": "CSAFPID-0093"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "94.0",
+                    "product": {
+                      "name": "Product 2.3.1 94.0",
+                      "product_id": "CSAFPID-0094"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "95.0",
+                    "product": {
+                      "name": "Product 2.3.1 95.0",
+                      "product_id": "CSAFPID-0095"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 2.3.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "96.0",
+                    "product": {
+                      "name": "Product 2.3.2 96.0",
+                      "product_id": "CSAFPID-0096"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "97.0",
+                    "product": {
+                      "name": "Product 2.3.2 97.0",
+                      "product_id": "CSAFPID-0097"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "98.0",
+                    "product": {
+                      "name": "Product 2.3.2 98.0",
+                      "product_id": "CSAFPID-0098"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "99.0",
+                    "product": {
+                      "name": "Product 2.3.2 99.0",
+                      "product_id": "CSAFPID-0099"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "100.0",
+                    "product": {
+                      "name": "Product 2.3.2 100.0",
+                      "product_id": "CSAFPID-0100"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 2.3.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "101.0",
+                    "product": {
+                      "name": "Product 2.3.3 101.0",
+                      "product_id": "CSAFPID-0101"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "102.0",
+                    "product": {
+                      "name": "Product 2.3.3 102.0",
+                      "product_id": "CSAFPID-0102"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "103.0",
+                    "product": {
+                      "name": "Product 2.3.3 103.0",
+                      "product_id": "CSAFPID-0103"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "104.0",
+                    "product": {
+                      "name": "Product 2.3.3 104.0",
+                      "product_id": "CSAFPID-0104"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "105.0",
+                    "product": {
+                      "name": "Product 2.3.3 105.0",
+                      "product_id": "CSAFPID-0105"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 2.4",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 2.4.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "106.0",
+                    "product": {
+                      "name": "Product 2.4.1 106.0",
+                      "product_id": "CSAFPID-0106"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "107.0",
+                    "product": {
+                      "name": "Product 2.4.1 107.0",
+                      "product_id": "CSAFPID-0107"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "108.0",
+                    "product": {
+                      "name": "Product 2.4.1 108.0",
+                      "product_id": "CSAFPID-0108"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "109.0",
+                    "product": {
+                      "name": "Product 2.4.1 109.0",
+                      "product_id": "CSAFPID-0109"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "110.0",
+                    "product": {
+                      "name": "Product 2.4.1 110.0",
+                      "product_id": "CSAFPID-0110"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 2.4.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "111.0",
+                    "product": {
+                      "name": "Product 2.4.2 111.0",
+                      "product_id": "CSAFPID-0111"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "112.0",
+                    "product": {
+                      "name": "Product 2.4.2 112.0",
+                      "product_id": "CSAFPID-0112"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "113.0",
+                    "product": {
+                      "name": "Product 2.4.2 113.0",
+                      "product_id": "CSAFPID-0113"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "114.0",
+                    "product": {
+                      "name": "Product 2.4.2 114.0",
+                      "product_id": "CSAFPID-0114"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "115.0",
+                    "product": {
+                      "name": "Product 2.4.2 115.0",
+                      "product_id": "CSAFPID-0115"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 2.4.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "116.0",
+                    "product": {
+                      "name": "Product 2.4.3 116.0",
+                      "product_id": "CSAFPID-0116"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "117.0",
+                    "product": {
+                      "name": "Product 2.4.3 117.0",
+                      "product_id": "CSAFPID-0117"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "118.0",
+                    "product": {
+                      "name": "Product 2.4.3 118.0",
+                      "product_id": "CSAFPID-0118"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "119.0",
+                    "product": {
+                      "name": "Product 2.4.3 119.0",
+                      "product_id": "CSAFPID-0119"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "120.0",
+                    "product": {
+                      "name": "Product 2.4.3 120.0",
+                      "product_id": "CSAFPID-0120"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "vendor",
+        "name": "Vendor 3",
+        "branches": [
+          {
+            "category": "product_family",
+            "name": "Family 3.1",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 3.1.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "121.0",
+                    "product": {
+                      "name": "Product 3.1.1 121.0",
+                      "product_id": "CSAFPID-0121"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "122.0",
+                    "product": {
+                      "name": "Product 3.1.1 122.0",
+                      "product_id": "CSAFPID-0122"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "123.0",
+                    "product": {
+                      "name": "Product 3.1.1 123.0",
+                      "product_id": "CSAFPID-0123"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "124.0",
+                    "product": {
+                      "name": "Product 3.1.1 124.0",
+                      "product_id": "CSAFPID-0124"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "125.0",
+                    "product": {
+                      "name": "Product 3.1.1 125.0",
+                      "product_id": "CSAFPID-0125"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 3.1.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "126.0",
+                    "product": {
+                      "name": "Product 3.1.2 126.0",
+                      "product_id": "CSAFPID-0126"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "127.0",
+                    "product": {
+                      "name": "Product 3.1.2 127.0",
+                      "product_id": "CSAFPID-0127"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "128.0",
+                    "product": {
+                      "name": "Product 3.1.2 128.0",
+                      "product_id": "CSAFPID-0128"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "129.0",
+                    "product": {
+                      "name": "Product 3.1.2 129.0",
+                      "product_id": "CSAFPID-0129"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "130.0",
+                    "product": {
+                      "name": "Product 3.1.2 130.0",
+                      "product_id": "CSAFPID-0130"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 3.1.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "131.0",
+                    "product": {
+                      "name": "Product 3.1.3 131.0",
+                      "product_id": "CSAFPID-0131"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "132.0",
+                    "product": {
+                      "name": "Product 3.1.3 132.0",
+                      "product_id": "CSAFPID-0132"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "133.0",
+                    "product": {
+                      "name": "Product 3.1.3 133.0",
+                      "product_id": "CSAFPID-0133"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "134.0",
+                    "product": {
+                      "name": "Product 3.1.3 134.0",
+                      "product_id": "CSAFPID-0134"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "135.0",
+                    "product": {
+                      "name": "Product 3.1.3 135.0",
+                      "product_id": "CSAFPID-0135"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 3.2",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 3.2.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "136.0",
+                    "product": {
+                      "name": "Product 3.2.1 136.0",
+                      "product_id": "CSAFPID-0136"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "137.0",
+                    "product": {
+                      "name": "Product 3.2.1 137.0",
+                      "product_id": "CSAFPID-0137"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "138.0",
+                    "product": {
+                      "name": "Product 3.2.1 138.0",
+                      "product_id": "CSAFPID-0138"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "139.0",
+                    "product": {
+                      "name": "Product 3.2.1 139.0",
+                      "product_id": "CSAFPID-0139"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "140.0",
+                    "product": {
+                      "name": "Product 3.2.1 140.0",
+                      "product_id": "CSAFPID-0140"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 3.2.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "141.0",
+                    "product": {
+                      "name": "Product 3.2.2 141.0",
+                      "product_id": "CSAFPID-0141"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "142.0",
+                    "product": {
+                      "name": "Product 3.2.2 142.0",
+                      "product_id": "CSAFPID-0142"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "143.0",
+                    "product": {
+                      "name": "Product 3.2.2 143.0",
+                      "product_id": "CSAFPID-0143"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "144.0",
+                    "product": {
+                      "name": "Product 3.2.2 144.0",
+                      "product_id": "CSAFPID-0144"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "145.0",
+                    "product": {
+                      "name": "Product 3.2.2 145.0",
+                      "product_id": "CSAFPID-0145"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 3.2.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "146.0",
+                    "product": {
+                      "name": "Product 3.2.3 146.0",
+                      "product_id": "CSAFPID-0146"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "147.0",
+                    "product": {
+                      "name": "Product 3.2.3 147.0",
+                      "product_id": "CSAFPID-0147"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "148.0",
+                    "product": {
+                      "name": "Product 3.2.3 148.0",
+                      "product_id": "CSAFPID-0148"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "149.0",
+                    "product": {
+                      "name": "Product 3.2.3 149.0",
+                      "product_id": "CSAFPID-0149"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "150.0",
+                    "product": {
+                      "name": "Product 3.2.3 150.0",
+                      "product_id": "CSAFPID-0150"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 3.3",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 3.3.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "151.0",
+                    "product": {
+                      "name": "Product 3.3.1 151.0",
+                      "product_id": "CSAFPID-0151"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "152.0",
+                    "product": {
+                      "name": "Product 3.3.1 152.0",
+                      "product_id": "CSAFPID-0152"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "153.0",
+                    "product": {
+                      "name": "Product 3.3.1 153.0",
+                      "product_id": "CSAFPID-0153"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "154.0",
+                    "product": {
+                      "name": "Product 3.3.1 154.0",
+                      "product_id": "CSAFPID-0154"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "155.0",
+                    "product": {
+                      "name": "Product 3.3.1 155.0",
+                      "product_id": "CSAFPID-0155"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 3.3.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "156.0",
+                    "product": {
+                      "name": "Product 3.3.2 156.0",
+                      "product_id": "CSAFPID-0156"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "157.0",
+                    "product": {
+                      "name": "Product 3.3.2 157.0",
+                      "product_id": "CSAFPID-0157"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "158.0",
+                    "product": {
+                      "name": "Product 3.3.2 158.0",
+                      "product_id": "CSAFPID-0158"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "159.0",
+                    "product": {
+                      "name": "Product 3.3.2 159.0",
+                      "product_id": "CSAFPID-0159"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "160.0",
+                    "product": {
+                      "name": "Product 3.3.2 160.0",
+                      "product_id": "CSAFPID-0160"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 3.3.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "161.0",
+                    "product": {
+                      "name": "Product 3.3.3 161.0",
+                      "product_id": "CSAFPID-0161"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "162.0",
+                    "product": {
+                      "name": "Product 3.3.3 162.0",
+                      "product_id": "CSAFPID-0162"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "163.0",
+                    "product": {
+                      "name": "Product 3.3.3 163.0",
+                      "product_id": "CSAFPID-0163"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "164.0",
+                    "product": {
+                      "name": "Product 3.3.3 164.0",
+                      "product_id": "CSAFPID-0164"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "165.0",
+                    "product": {
+                      "name": "Product 3.3.3 165.0",
+                      "product_id": "CSAFPID-0165"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 3.4",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 3.4.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "166.0",
+                    "product": {
+                      "name": "Product 3.4.1 166.0",
+                      "product_id": "CSAFPID-0166"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "167.0",
+                    "product": {
+                      "name": "Product 3.4.1 167.0",
+                      "product_id": "CSAFPID-0167"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "168.0",
+                    "product": {
+                      "name": "Product 3.4.1 168.0",
+                      "product_id": "CSAFPID-0168"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "169.0",
+                    "product": {
+                      "name": "Product 3.4.1 169.0",
+                      "product_id": "CSAFPID-0169"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "170.0",
+                    "product": {
+                      "name": "Product 3.4.1 170.0",
+                      "product_id": "CSAFPID-0170"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 3.4.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "171.0",
+                    "product": {
+                      "name": "Product 3.4.2 171.0",
+                      "product_id": "CSAFPID-0171"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "172.0",
+                    "product": {
+                      "name": "Product 3.4.2 172.0",
+                      "product_id": "CSAFPID-0172"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "173.0",
+                    "product": {
+                      "name": "Product 3.4.2 173.0",
+                      "product_id": "CSAFPID-0173"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "174.0",
+                    "product": {
+                      "name": "Product 3.4.2 174.0",
+                      "product_id": "CSAFPID-0174"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "175.0",
+                    "product": {
+                      "name": "Product 3.4.2 175.0",
+                      "product_id": "CSAFPID-0175"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 3.4.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "176.0",
+                    "product": {
+                      "name": "Product 3.4.3 176.0",
+                      "product_id": "CSAFPID-0176"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "177.0",
+                    "product": {
+                      "name": "Product 3.4.3 177.0",
+                      "product_id": "CSAFPID-0177"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "178.0",
+                    "product": {
+                      "name": "Product 3.4.3 178.0",
+                      "product_id": "CSAFPID-0178"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "179.0",
+                    "product": {
+                      "name": "Product 3.4.3 179.0",
+                      "product_id": "CSAFPID-0179"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "180.0",
+                    "product": {
+                      "name": "Product 3.4.3 180.0",
+                      "product_id": "CSAFPID-0180"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "vendor",
+        "name": "Vendor 4",
+        "branches": [
+          {
+            "category": "product_family",
+            "name": "Family 4.1",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 4.1.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "181.0",
+                    "product": {
+                      "name": "Product 4.1.1 181.0",
+                      "product_id": "CSAFPID-0181"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "182.0",
+                    "product": {
+                      "name": "Product 4.1.1 182.0",
+                      "product_id": "CSAFPID-0182"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "183.0",
+                    "product": {
+                      "name": "Product 4.1.1 183.0",
+                      "product_id": "CSAFPID-0183"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "184.0",
+                    "product": {
+                      "name": "Product 4.1.1 184.0",
+                      "product_id": "CSAFPID-0184"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "185.0",
+                    "product": {
+                      "name": "Product 4.1.1 185.0",
+                      "product_id": "CSAFPID-0185"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 4.1.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "186.0",
+                    "product": {
+                      "name": "Product 4.1.2 186.0",
+                      "product_id": "CSAFPID-0186"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "187.0",
+                    "product": {
+                      "name": "Product 4.1.2 187.0",
+                      "product_id": "CSAFPID-0187"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "188.0",
+                    "product": {
+                      "name": "Product 4.1.2 188.0",
+                      "product_id": "CSAFPID-0188"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "189.0",
+                    "product": {
+                      "name": "Product 4.1.2 189.0",
+                      "product_id": "CSAFPID-0189"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "190.0",
+                    "product": {
+                      "name": "Product 4.1.2 190.0",
+                      "product_id": "CSAFPID-0190"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 4.1.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "191.0",
+                    "product": {
+                      "name": "Product 4.1.3 191.0",
+                      "product_id": "CSAFPID-0191"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "192.0",
+                    "product": {
+                      "name": "Product 4.1.3 192.0",
+                      "product_id": "CSAFPID-0192"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "193.0",
+                    "product": {
+                      "name": "Product 4.1.3 193.0",
+                      "product_id": "CSAFPID-0193"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "194.0",
+                    "product": {
+                      "name": "Product 4.1.3 194.0",
+                      "product_id": "CSAFPID-0194"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "195.0",
+                    "product": {
+                      "name": "Product 4.1.3 195.0",
+                      "product_id": "CSAFPID-0195"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 4.2",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 4.2.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "196.0",
+                    "product": {
+                      "name": "Product 4.2.1 196.0",
+                      "product_id": "CSAFPID-0196"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "197.0",
+                    "product": {
+                      "name": "Product 4.2.1 197.0",
+                      "product_id": "CSAFPID-0197"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "198.0",
+                    "product": {
+                      "name": "Product 4.2.1 198.0",
+                      "product_id": "CSAFPID-0198"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "199.0",
+                    "product": {
+                      "name": "Product 4.2.1 199.0",
+                      "product_id": "CSAFPID-0199"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "200.0",
+                    "product": {
+                      "name": "Product 4.2.1 200.0",
+                      "product_id": "CSAFPID-0200"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 4.2.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "201.0",
+                    "product": {
+                      "name": "Product 4.2.2 201.0",
+                      "product_id": "CSAFPID-0201"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "202.0",
+                    "product": {
+                      "name": "Product 4.2.2 202.0",
+                      "product_id": "CSAFPID-0202"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "203.0",
+                    "product": {
+                      "name": "Product 4.2.2 203.0",
+                      "product_id": "CSAFPID-0203"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "204.0",
+                    "product": {
+                      "name": "Product 4.2.2 204.0",
+                      "product_id": "CSAFPID-0204"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "205.0",
+                    "product": {
+                      "name": "Product 4.2.2 205.0",
+                      "product_id": "CSAFPID-0205"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 4.2.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "206.0",
+                    "product": {
+                      "name": "Product 4.2.3 206.0",
+                      "product_id": "CSAFPID-0206"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "207.0",
+                    "product": {
+                      "name": "Product 4.2.3 207.0",
+                      "product_id": "CSAFPID-0207"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "208.0",
+                    "product": {
+                      "name": "Product 4.2.3 208.0",
+                      "product_id": "CSAFPID-0208"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "209.0",
+                    "product": {
+                      "name": "Product 4.2.3 209.0",
+                      "product_id": "CSAFPID-0209"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "210.0",
+                    "product": {
+                      "name": "Product 4.2.3 210.0",
+                      "product_id": "CSAFPID-0210"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 4.3",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 4.3.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "211.0",
+                    "product": {
+                      "name": "Product 4.3.1 211.0",
+                      "product_id": "CSAFPID-0211"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "212.0",
+                    "product": {
+                      "name": "Product 4.3.1 212.0",
+                      "product_id": "CSAFPID-0212"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "213.0",
+                    "product": {
+                      "name": "Product 4.3.1 213.0",
+                      "product_id": "CSAFPID-0213"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "214.0",
+                    "product": {
+                      "name": "Product 4.3.1 214.0",
+                      "product_id": "CSAFPID-0214"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "215.0",
+                    "product": {
+                      "name": "Product 4.3.1 215.0",
+                      "product_id": "CSAFPID-0215"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 4.3.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "216.0",
+                    "product": {
+                      "name": "Product 4.3.2 216.0",
+                      "product_id": "CSAFPID-0216"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "217.0",
+                    "product": {
+                      "name": "Product 4.3.2 217.0",
+                      "product_id": "CSAFPID-0217"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "218.0",
+                    "product": {
+                      "name": "Product 4.3.2 218.0",
+                      "product_id": "CSAFPID-0218"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "219.0",
+                    "product": {
+                      "name": "Product 4.3.2 219.0",
+                      "product_id": "CSAFPID-0219"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "220.0",
+                    "product": {
+                      "name": "Product 4.3.2 220.0",
+                      "product_id": "CSAFPID-0220"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 4.3.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "221.0",
+                    "product": {
+                      "name": "Product 4.3.3 221.0",
+                      "product_id": "CSAFPID-0221"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "222.0",
+                    "product": {
+                      "name": "Product 4.3.3 222.0",
+                      "product_id": "CSAFPID-0222"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "223.0",
+                    "product": {
+                      "name": "Product 4.3.3 223.0",
+                      "product_id": "CSAFPID-0223"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "224.0",
+                    "product": {
+                      "name": "Product 4.3.3 224.0",
+                      "product_id": "CSAFPID-0224"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "225.0",
+                    "product": {
+                      "name": "Product 4.3.3 225.0",
+                      "product_id": "CSAFPID-0225"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 4.4",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 4.4.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "226.0",
+                    "product": {
+                      "name": "Product 4.4.1 226.0",
+                      "product_id": "CSAFPID-0226"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "227.0",
+                    "product": {
+                      "name": "Product 4.4.1 227.0",
+                      "product_id": "CSAFPID-0227"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "228.0",
+                    "product": {
+                      "name": "Product 4.4.1 228.0",
+                      "product_id": "CSAFPID-0228"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "229.0",
+                    "product": {
+                      "name": "Product 4.4.1 229.0",
+                      "product_id": "CSAFPID-0229"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "230.0",
+                    "product": {
+                      "name": "Product 4.4.1 230.0",
+                      "product_id": "CSAFPID-0230"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 4.4.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "231.0",
+                    "product": {
+                      "name": "Product 4.4.2 231.0",
+                      "product_id": "CSAFPID-0231"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "232.0",
+                    "product": {
+                      "name": "Product 4.4.2 232.0",
+                      "product_id": "CSAFPID-0232"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "233.0",
+                    "product": {
+                      "name": "Product 4.4.2 233.0",
+                      "product_id": "CSAFPID-0233"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "234.0",
+                    "product": {
+                      "name": "Product 4.4.2 234.0",
+                      "product_id": "CSAFPID-0234"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "235.0",
+                    "product": {
+                      "name": "Product 4.4.2 235.0",
+                      "product_id": "CSAFPID-0235"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 4.4.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "236.0",
+                    "product": {
+                      "name": "Product 4.4.3 236.0",
+                      "product_id": "CSAFPID-0236"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "237.0",
+                    "product": {
+                      "name": "Product 4.4.3 237.0",
+                      "product_id": "CSAFPID-0237"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "238.0",
+                    "product": {
+                      "name": "Product 4.4.3 238.0",
+                      "product_id": "CSAFPID-0238"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "239.0",
+                    "product": {
+                      "name": "Product 4.4.3 239.0",
+                      "product_id": "CSAFPID-0239"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "240.0",
+                    "product": {
+                      "name": "Product 4.4.3 240.0",
+                      "product_id": "CSAFPID-0240"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "category": "vendor",
+        "name": "Vendor 5",
+        "branches": [
+          {
+            "category": "product_family",
+            "name": "Family 5.1",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 5.1.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "241.0",
+                    "product": {
+                      "name": "Product 5.1.1 241.0",
+                      "product_id": "CSAFPID-0241"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "242.0",
+                    "product": {
+                      "name": "Product 5.1.1 242.0",
+                      "product_id": "CSAFPID-0242"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "243.0",
+                    "product": {
+                      "name": "Product 5.1.1 243.0",
+                      "product_id": "CSAFPID-0243"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "244.0",
+                    "product": {
+                      "name": "Product 5.1.1 244.0",
+                      "product_id": "CSAFPID-0244"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "245.0",
+                    "product": {
+                      "name": "Product 5.1.1 245.0",
+                      "product_id": "CSAFPID-0245"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 5.1.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "246.0",
+                    "product": {
+                      "name": "Product 5.1.2 246.0",
+                      "product_id": "CSAFPID-0246"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "247.0",
+                    "product": {
+                      "name": "Product 5.1.2 247.0",
+                      "product_id": "CSAFPID-0247"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "248.0",
+                    "product": {
+                      "name": "Product 5.1.2 248.0",
+                      "product_id": "CSAFPID-0248"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "249.0",
+                    "product": {
+                      "name": "Product 5.1.2 249.0",
+                      "product_id": "CSAFPID-0249"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "250.0",
+                    "product": {
+                      "name": "Product 5.1.2 250.0",
+                      "product_id": "CSAFPID-0250"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 5.1.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "251.0",
+                    "product": {
+                      "name": "Product 5.1.3 251.0",
+                      "product_id": "CSAFPID-0251"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "252.0",
+                    "product": {
+                      "name": "Product 5.1.3 252.0",
+                      "product_id": "CSAFPID-0252"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "253.0",
+                    "product": {
+                      "name": "Product 5.1.3 253.0",
+                      "product_id": "CSAFPID-0253"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "254.0",
+                    "product": {
+                      "name": "Product 5.1.3 254.0",
+                      "product_id": "CSAFPID-0254"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "255.0",
+                    "product": {
+                      "name": "Product 5.1.3 255.0",
+                      "product_id": "CSAFPID-0255"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 5.2",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 5.2.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "256.0",
+                    "product": {
+                      "name": "Product 5.2.1 256.0",
+                      "product_id": "CSAFPID-0256"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "257.0",
+                    "product": {
+                      "name": "Product 5.2.1 257.0",
+                      "product_id": "CSAFPID-0257"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "258.0",
+                    "product": {
+                      "name": "Product 5.2.1 258.0",
+                      "product_id": "CSAFPID-0258"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "259.0",
+                    "product": {
+                      "name": "Product 5.2.1 259.0",
+                      "product_id": "CSAFPID-0259"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "260.0",
+                    "product": {
+                      "name": "Product 5.2.1 260.0",
+                      "product_id": "CSAFPID-0260"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 5.2.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "261.0",
+                    "product": {
+                      "name": "Product 5.2.2 261.0",
+                      "product_id": "CSAFPID-0261"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "262.0",
+                    "product": {
+                      "name": "Product 5.2.2 262.0",
+                      "product_id": "CSAFPID-0262"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "263.0",
+                    "product": {
+                      "name": "Product 5.2.2 263.0",
+                      "product_id": "CSAFPID-0263"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "264.0",
+                    "product": {
+                      "name": "Product 5.2.2 264.0",
+                      "product_id": "CSAFPID-0264"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "265.0",
+                    "product": {
+                      "name": "Product 5.2.2 265.0",
+                      "product_id": "CSAFPID-0265"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 5.2.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "266.0",
+                    "product": {
+                      "name": "Product 5.2.3 266.0",
+                      "product_id": "CSAFPID-0266"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "267.0",
+                    "product": {
+                      "name": "Product 5.2.3 267.0",
+                      "product_id": "CSAFPID-0267"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "268.0",
+                    "product": {
+                      "name": "Product 5.2.3 268.0",
+                      "product_id": "CSAFPID-0268"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "269.0",
+                    "product": {
+                      "name": "Product 5.2.3 269.0",
+                      "product_id": "CSAFPID-0269"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "270.0",
+                    "product": {
+                      "name": "Product 5.2.3 270.0",
+                      "product_id": "CSAFPID-0270"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 5.3",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 5.3.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "271.0",
+                    "product": {
+                      "name": "Product 5.3.1 271.0",
+                      "product_id": "CSAFPID-0271"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "272.0",
+                    "product": {
+                      "name": "Product 5.3.1 272.0",
+                      "product_id": "CSAFPID-0272"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "273.0",
+                    "product": {
+                      "name": "Product 5.3.1 273.0",
+                      "product_id": "CSAFPID-0273"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "274.0",
+                    "product": {
+                      "name": "Product 5.3.1 274.0",
+                      "product_id": "CSAFPID-0274"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "275.0",
+                    "product": {
+                      "name": "Product 5.3.1 275.0",
+                      "product_id": "CSAFPID-0275"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 5.3.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "276.0",
+                    "product": {
+                      "name": "Product 5.3.2 276.0",
+                      "product_id": "CSAFPID-0276"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "277.0",
+                    "product": {
+                      "name": "Product 5.3.2 277.0",
+                      "product_id": "CSAFPID-0277"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "278.0",
+                    "product": {
+                      "name": "Product 5.3.2 278.0",
+                      "product_id": "CSAFPID-0278"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "279.0",
+                    "product": {
+                      "name": "Product 5.3.2 279.0",
+                      "product_id": "CSAFPID-0279"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "280.0",
+                    "product": {
+                      "name": "Product 5.3.2 280.0",
+                      "product_id": "CSAFPID-0280"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 5.3.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "281.0",
+                    "product": {
+                      "name": "Product 5.3.3 281.0",
+                      "product_id": "CSAFPID-0281"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "282.0",
+                    "product": {
+                      "name": "Product 5.3.3 282.0",
+                      "product_id": "CSAFPID-0282"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "283.0",
+                    "product": {
+                      "name": "Product 5.3.3 283.0",
+                      "product_id": "CSAFPID-0283"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "284.0",
+                    "product": {
+                      "name": "Product 5.3.3 284.0",
+                      "product_id": "CSAFPID-0284"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "285.0",
+                    "product": {
+                      "name": "Product 5.3.3 285.0",
+                      "product_id": "CSAFPID-0285"
+                    }
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "category": "product_family",
+            "name": "Family 5.4",
+            "branches": [
+              {
+                "category": "product_name",
+                "name": "Product 5.4.1",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "286.0",
+                    "product": {
+                      "name": "Product 5.4.1 286.0",
+                      "product_id": "CSAFPID-0286"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "287.0",
+                    "product": {
+                      "name": "Product 5.4.1 287.0",
+                      "product_id": "CSAFPID-0287"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "288.0",
+                    "product": {
+                      "name": "Product 5.4.1 288.0",
+                      "product_id": "CSAFPID-0288"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "289.0",
+                    "product": {
+                      "name": "Product 5.4.1 289.0",
+                      "product_id": "CSAFPID-0289"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "290.0",
+                    "product": {
+                      "name": "Product 5.4.1 290.0",
+                      "product_id": "CSAFPID-0290"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 5.4.2",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "291.0",
+                    "product": {
+                      "name": "Product 5.4.2 291.0",
+                      "product_id": "CSAFPID-0291"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "292.0",
+                    "product": {
+                      "name": "Product 5.4.2 292.0",
+                      "product_id": "CSAFPID-0292"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "293.0",
+                    "product": {
+                      "name": "Product 5.4.2 293.0",
+                      "product_id": "CSAFPID-0293"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "294.0",
+                    "product": {
+                      "name": "Product 5.4.2 294.0",
+                      "product_id": "CSAFPID-0294"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "295.0",
+                    "product": {
+                      "name": "Product 5.4.2 295.0",
+                      "product_id": "CSAFPID-0295"
+                    }
+                  }
+                ]
+              },
+              {
+                "category": "product_name",
+                "name": "Product 5.4.3",
+                "branches": [
+                  {
+                    "category": "product_version",
+                    "name": "296.0",
+                    "product": {
+                      "name": "Product 5.4.3 296.0",
+                      "product_id": "CSAFPID-0296"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "297.0",
+                    "product": {
+                      "name": "Product 5.4.3 297.0",
+                      "product_id": "CSAFPID-0297"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "298.0",
+                    "product": {
+                      "name": "Product 5.4.3 298.0",
+                      "product_id": "CSAFPID-0298"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "299.0",
+                    "product": {
+                      "name": "Product 5.4.3 299.0",
+                      "product_id": "CSAFPID-0299"
+                    }
+                  },
+                  {
+                    "category": "product_version",
+                    "name": "300.0",
+                    "product": {
+                      "name": "Product 5.4.3 300.0",
+                      "product_id": "CSAFPID-0300"
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "product_paths": [
+      {
+        "beginning_product_reference": "CSAFPID-0001",
+        "full_product_name": {
+          "name": "Example Product 1.0 combined with 2.0",
+          "product_id": "CSAFPID-P001"
+        },
+        "subpaths": [
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0002"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0005",
+        "full_product_name": {
+          "name": "Example Product 5.0 combined with 6.0 and 7.0",
+          "product_id": "CSAFPID-P002"
+        },
+        "subpaths": [
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0006"
+          },
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0007"
+          },
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0008"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0009",
+        "full_product_name": {
+          "name": "Example Product 9.0 combined with 10.0",
+          "product_id": "CSAFPID-P003"
+        },
+        "subpaths": [
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0010"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0013",
+        "full_product_name": {
+          "name": "Example Product 13.0 combined with 14.0 and 15.0",
+          "product_id": "CSAFPID-P004"
+        },
+        "subpaths": [
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0014"
+          },
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0015"
+          },
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0016"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0017",
+        "full_product_name": {
+          "name": "Example Product 17.0 combined with 18.0",
+          "product_id": "CSAFPID-P005"
+        },
+        "subpaths": [
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0018"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0021",
+        "full_product_name": {
+          "name": "Example Product 21.0 combined with 22.0 and 23.0",
+          "product_id": "CSAFPID-P006"
+        },
+        "subpaths": [
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0022"
+          },
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0023"
+          },
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0024"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0025",
+        "full_product_name": {
+          "name": "Example Product 25.0 combined with 26.0",
+          "product_id": "CSAFPID-P007"
+        },
+        "subpaths": [
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0026"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0029",
+        "full_product_name": {
+          "name": "Example Product 29.0 combined with 30.0 and 31.0",
+          "product_id": "CSAFPID-P008"
+        },
+        "subpaths": [
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0030"
+          },
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0031"
+          },
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0032"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0033",
+        "full_product_name": {
+          "name": "Example Product 33.0 combined with 34.0",
+          "product_id": "CSAFPID-P009"
+        },
+        "subpaths": [
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0034"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0037",
+        "full_product_name": {
+          "name": "Example Product 37.0 combined with 38.0 and 39.0",
+          "product_id": "CSAFPID-P010"
+        },
+        "subpaths": [
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0038"
+          },
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0039"
+          },
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0040"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0041",
+        "full_product_name": {
+          "name": "Example Product 41.0 combined with 42.0",
+          "product_id": "CSAFPID-P011"
+        },
+        "subpaths": [
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0042"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0045",
+        "full_product_name": {
+          "name": "Example Product 45.0 combined with 46.0 and 47.0",
+          "product_id": "CSAFPID-P012"
+        },
+        "subpaths": [
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0046"
+          },
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0047"
+          },
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0048"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0049",
+        "full_product_name": {
+          "name": "Example Product 49.0 combined with 50.0",
+          "product_id": "CSAFPID-P013"
+        },
+        "subpaths": [
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0050"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0053",
+        "full_product_name": {
+          "name": "Example Product 53.0 combined with 54.0 and 55.0",
+          "product_id": "CSAFPID-P014"
+        },
+        "subpaths": [
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0054"
+          },
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0055"
+          },
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0056"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0057",
+        "full_product_name": {
+          "name": "Example Product 57.0 combined with 58.0",
+          "product_id": "CSAFPID-P015"
+        },
+        "subpaths": [
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0058"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0061",
+        "full_product_name": {
+          "name": "Example Product 61.0 combined with 62.0 and 63.0",
+          "product_id": "CSAFPID-P016"
+        },
+        "subpaths": [
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0062"
+          },
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0063"
+          },
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0064"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0065",
+        "full_product_name": {
+          "name": "Example Product 65.0 combined with 66.0",
+          "product_id": "CSAFPID-P017"
+        },
+        "subpaths": [
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0066"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0069",
+        "full_product_name": {
+          "name": "Example Product 69.0 combined with 70.0 and 71.0",
+          "product_id": "CSAFPID-P018"
+        },
+        "subpaths": [
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0070"
+          },
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0071"
+          },
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0072"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0073",
+        "full_product_name": {
+          "name": "Example Product 73.0 combined with 74.0",
+          "product_id": "CSAFPID-P019"
+        },
+        "subpaths": [
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0074"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0077",
+        "full_product_name": {
+          "name": "Example Product 77.0 combined with 78.0 and 79.0",
+          "product_id": "CSAFPID-P020"
+        },
+        "subpaths": [
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0078"
+          },
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0079"
+          },
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0080"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0081",
+        "full_product_name": {
+          "name": "Example Product 81.0 combined with 82.0",
+          "product_id": "CSAFPID-P021"
+        },
+        "subpaths": [
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0082"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0085",
+        "full_product_name": {
+          "name": "Example Product 85.0 combined with 86.0 and 87.0",
+          "product_id": "CSAFPID-P022"
+        },
+        "subpaths": [
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0086"
+          },
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0087"
+          },
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0088"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0089",
+        "full_product_name": {
+          "name": "Example Product 89.0 combined with 90.0",
+          "product_id": "CSAFPID-P023"
+        },
+        "subpaths": [
+          {
+            "category": "installed_with",
+            "next_product_reference": "CSAFPID-0090"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0093",
+        "full_product_name": {
+          "name": "Example Product 93.0 combined with 94.0 and 95.0",
+          "product_id": "CSAFPID-P024"
+        },
+        "subpaths": [
+          {
+            "category": "optional_component_of",
+            "next_product_reference": "CSAFPID-0094"
+          },
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0095"
+          },
+          {
+            "category": "default_component_of",
+            "next_product_reference": "CSAFPID-0096"
+          }
+        ]
+      },
+      {
+        "beginning_product_reference": "CSAFPID-0097",
+        "full_product_name": {
+          "name": "Example Product 97.0 combined with 98.0",
+          "product_id": "CSAFPID-P025"
+        },
+        "subpaths": [
+          {
+            "category": "external_component_of",
+            "next_product_reference": "CSAFPID-0098"
+          }
+        ]
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "cve": "CVE-2026-0001",
+      "title": "Example vulnerability",
+      "notes": [
+        {
+          "category": "description",
+          "text": "Example vulnerability affecting several products."
+        }
+      ],
+      "product_status": {
+        "fixed": [
+          "CSAFPID-0002",
+          "CSAFPID-0300"
+        ],
+        "known_affected": [
+          "CSAFPID-P001",
+          "CSAFPID-P003",
+          "CSAFPID-P005",
+          "CSAFPID-P007",
+          "CSAFPID-P009",
+          "CSAFPID-P011",
+          "CSAFPID-P013",
+          "CSAFPID-P015",
+          "CSAFPID-P017",
+          "CSAFPID-P019",
+          "CSAFPID-P021",
+          "CSAFPID-P023",
+          "CSAFPID-P025",
+          "CSAFPID-0001",
+          "CSAFPID-0050"
+        ],
+        "known_not_affected": [
+          "CSAFPID-P002",
+          "CSAFPID-P004",
+          "CSAFPID-P006",
+          "CSAFPID-P008",
+          "CSAFPID-P010",
+          "CSAFPID-P012",
+          "CSAFPID-P014",
+          "CSAFPID-P016",
+          "CSAFPID-P018",
+          "CSAFPID-P020",
+          "CSAFPID-P022",
+          "CSAFPID-P024"
+        ]
+      }
+    }
+  ]
+}

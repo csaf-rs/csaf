@@ -62,11 +62,41 @@ fn bad_file_benchmark(c: &mut Criterion) {
     group.finish();
 }
 
+/// Benchmarks synthetic files that contain 150, 300 and 600 products and 25 product paths linking
+/// these, as well as one vulnerability to trigger test case 6.1.27.13
+fn many_products_benchmark(c: &mut Criterion) {
+    let inputs = [
+        (
+            "150 Products",
+            PathBuf::from("benches/data/csaf_2_1-products-half.json"),
+        ),
+        ("300 Products", PathBuf::from("benches/data/csaf_2_1-products.json")),
+        (
+            "600 Products",
+            PathBuf::from("benches/data/csaf_2_1-products-double.json"),
+        ),
+    ];
+    let test_suite = String::from("full");
+
+    let mut group = c.benchmark_group("Many Products");
+
+    group.measurement_time(Duration::from_secs(6));
+
+    for (name, input) in &inputs {
+        group.bench_function(*name, |b| {
+            b.iter(|| validate(input, "2.1", std::slice::from_ref(&test_suite)))
+        });
+    }
+
+    group.finish();
+}
+
 criterion_group!(
     validator_benches,
     red_hat_benchmark,
     csaf_oasis_benchmark,
-    bad_file_benchmark
+    bad_file_benchmark,
+    many_products_benchmark,
 );
 
 criterion_main!(validator_benches);

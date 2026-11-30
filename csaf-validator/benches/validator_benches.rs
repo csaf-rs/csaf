@@ -80,7 +80,7 @@ fn many_products_benchmark(c: &mut Criterion) {
 
     let mut group = c.benchmark_group("Many Products");
 
-    group.measurement_time(Duration::from_secs(6));
+    group.measurement_time(Duration::from_secs(11));
 
     for (name, input) in &inputs {
         group.bench_function(*name, |b| {

@@ -34,21 +34,20 @@ fn get_fixed_group(product_status: &impl ProductStatusTrait) -> Vec<&str> {
 }
 
 /// Returns all product IDs in a product_status's affected group
-fn get_affected_group(product_status: &impl ProductStatusTrait) -> Vec<&str> {
+fn get_affected_group(product_status: &impl ProductStatusTrait) -> HashSet<&str> {
     product_status
         .get_known_affected()
         .into_iter()
         .flatten()
         .chain(product_status.get_first_affected().into_iter().flatten())
         .chain(product_status.get_last_affected().into_iter().flatten())
-        .unique()
         .collect()
 }
 
 /// Returns a mapping of vulnerability indices to their fixed and affected product IDs
 fn extract_vulnerability_related_products<T: VulnerabilityTrait>(
     vulnerabilities: &[T],
-) -> Vec<(usize, Vec<&str>, Vec<&str>)> {
+) -> Vec<(usize, Vec<&str>, HashSet<&str>)> {
     vulnerabilities
         .iter()
         .enumerate()
@@ -69,9 +68,9 @@ fn extract_vulnerability_related_products<T: VulnerabilityTrait>(
 }
 
 /// Maps product IDs to the branch path of their `product_name` parent
-fn determine_product_branch_mapping<'a, FPN: ProductTrait + 'a, B: BranchTrait<FPN>>(
-    leaf_paths: &'a [(Vec<&'a B>, Vec<usize>)],
-) -> HashMap<&'a str, &'a [usize]> {
+fn determine_product_branch_mapping<'a, 'b, FPN: ProductTrait + 'a, B: BranchTrait<FPN>>(
+    leaf_paths: &'b [(Vec<&'a B>, Vec<usize>)],
+) -> HashMap<&'a str, &'b [usize]> {
     leaf_paths
         .iter()
         .filter_map(|(branches, idxs)| {
@@ -94,57 +93,119 @@ fn determine_product_branch_mapping<'a, FPN: ProductTrait + 'a, B: BranchTrait<F
 fn build_installed_with_graph<'a, FPN: ProductTrait + 'a, PP: ProductPathTrait<FPN>>(
     product_paths: &'a [PP],
 ) -> HashMap<&'a str, Vec<&'a str>> {
-    let mut graph = HashMap::new();
+    let mut graph: HashMap<&str, Vec<&str>> = HashMap::new();
 
-    for path in product_paths.iter().filter(|path| {
-        path.get_subpath_product_references_with_category()
-            .iter()
-            .any(|(category, _)| *category == CategoryOfTheRelationship::InstalledWith)
-    }) {
-        let beginning_product_reference = path.get_beginning_product_reference();
-        let product_id = path.get_full_product_name().get_product_id();
-        graph
-            .entry(product_id)
-            .and_modify(|ancestors: &mut Vec<&str>| ancestors.push(beginning_product_reference))
-            .or_insert(vec![beginning_product_reference]);
-        for (_, installed_with_subpath) in path
-            .get_subpath_product_references_with_category()
+    for path in product_paths {
+        let subpath_references = path.get_subpath_product_references_with_category();
+        let mut installed_with_references = subpath_references
             .iter()
             .filter(|(category, _)| *category == CategoryOfTheRelationship::InstalledWith)
-        {
-            graph
-                .entry(*installed_with_subpath)
-                .and_modify(|ancestors: &mut Vec<&str>| ancestors.push(product_id))
-                .or_insert(vec![product_id]);
+            .peekable();
+        if installed_with_references.peek().is_none() {
+            continue;
         }
+
+        let beginning_product_reference = path.get_beginning_product_reference();
+        let product_id = path.get_full_product_name().get_product_id();
+        graph.entry(product_id).or_default().push(beginning_product_reference);
+        for (_, installed_with_subpath) in installed_with_references {
+            graph.entry(*installed_with_subpath).or_default().push(product_id);
+        }
+    }
+
+    for ancestors in graph.values_mut() {
+        ancestors.sort_unstable();
+        ancestors.dedup();
     }
 
     graph
 }
 
-/// Follows a product path an collects visited nodes excluding the start
-fn walk_product_path<'a>(start: &'a str, graph: &'a HashMap<&'a str, Vec<&'a str>>) -> HashSet<&'a str> {
+/// Returns true if an affected product is reachable from `start` (excluding `start` itself)
+/// via the `installed_with` graph
+fn reaches_affected_product(start: &str, graph: &HashMap<&str, Vec<&str>>, affected: &HashSet<&str>) -> bool {
+    if graph.is_empty() || !graph.contains_key(start) {
+        return false;
+    }
+
     let mut stack = vec![start];
-    let mut path = HashSet::new();
+    let mut visited = HashSet::new();
 
     while let Some(current) = stack.pop() {
         let Some(ancestors) = graph.get(current) else {
             continue;
         };
         for &ancestor in ancestors {
-            if ancestor != start && path.insert(ancestor) {
+            if ancestor != start && visited.insert(ancestor) {
+                if affected.contains(ancestor) {
+                    return true;
+                }
                 stack.push(ancestor);
             }
         }
     }
 
-    path
+    false
 }
 
-/// Creates a mapping for every product ID to it's corresponding products
-fn determine_corresponding_products(doc: &impl CsafTrait) -> Option<HashMap<String, HashSet<String>>> {
-    let mut corresponding_products = HashMap::new();
+/// Corresponding products represented as equivalence classes instead of a pairwise relation.
+///
+/// Two different products correspond if they share a branch group or a path group. Products
+/// related via `installed_with` are resolved lazily using the graph.
+struct CorrespondingProducts<'a> {
+    /// Product ID -> group of products below the same `product_name` branch (or all
+    /// `full_product_names` if no such branch exists)
+    branch_groups: HashMap<&'a str, usize>,
+    /// Product ID -> group of products created by product paths with equal context and
+    /// corresponding beginning products
+    path_groups: HashMap<&'a str, usize>,
+    installed_with_graph: HashMap<&'a str, Vec<&'a str>>,
+}
 
+/// Per vulnerability lookup of the affected products
+struct AffectedLookup<'a> {
+    affected: HashSet<&'a str>,
+    branch_group_counts: HashMap<usize, usize>,
+    path_group_counts: HashMap<usize, usize>,
+}
+
+impl<'a> CorrespondingProducts<'a> {
+    fn affected_lookup(&self, affected: HashSet<&'a str>) -> AffectedLookup<'a> {
+        let mut branch_group_counts = HashMap::new();
+        let mut path_group_counts = HashMap::new();
+        for &product in &affected {
+            if let Some(&group) = self.branch_groups.get(product) {
+                *branch_group_counts.entry(group).or_insert(0) += 1;
+            }
+            if let Some(&group) = self.path_groups.get(product) {
+                *path_group_counts.entry(group).or_insert(0) += 1;
+            }
+        }
+        AffectedLookup {
+            affected,
+            branch_group_counts,
+            path_group_counts,
+        }
+    }
+
+    /// Checks whether a product different from `product_id` that corresponds to it is affected
+    fn has_corresponding_affected(&self, product_id: &str, lookup: &AffectedLookup) -> bool {
+        let own = usize::from(lookup.affected.contains(product_id));
+        let has_peer = |groups: &HashMap<&str, usize>, counts: &HashMap<usize, usize>| {
+            groups
+                .get(product_id)
+                .and_then(|group| counts.get(group))
+                .is_some_and(|count| count - own > 0)
+        };
+
+        has_peer(&self.branch_groups, &lookup.branch_group_counts)
+            || has_peer(&self.path_groups, &lookup.path_group_counts)
+            || reaches_affected_product(product_id, &self.installed_with_graph, &lookup.affected)
+    }
+}
+
+/// Determines the groups of corresponding products in linear time
+fn determine_corresponding_products(doc: &impl CsafTrait) -> Option<CorrespondingProducts<'_>> {
     let product_tree = doc.get_product_tree()?;
 
     // Corresponding versions are usually in the same branches element
@@ -153,94 +214,46 @@ fn determine_corresponding_products(doc: &impl CsafTrait) -> Option<HashMap<Stri
     let leaf_paths = product_tree.collect_leaf_paths();
     let product_branch_mapping = determine_product_branch_mapping(&leaf_paths);
 
-    for (&product_id, product_name_branch) in &product_branch_mapping {
-        corresponding_products
-            .entry(product_id.to_string())
-            .and_modify(|related_products: &mut HashSet<String>| {
-                related_products.extend(
-                    product_branch_mapping
-                        .iter()
-                        .filter(|(prod_id, _)| *prod_id != &product_id)
-                        .filter(|(_, prod_name_branch)| *prod_name_branch == product_name_branch)
-                        .map(|(prod_id, _)| prod_id.to_string()),
-                )
-            })
-            .or_insert(
-                product_branch_mapping
-                    .iter()
-                    .filter(|(prod_id, _)| *prod_id != &product_id)
-                    .filter(|(_, prod_name_branch)| *prod_name_branch == product_name_branch)
-                    .map(|(prod_id, _)| prod_id.to_string())
-                    .collect(),
-            );
-    }
-
-    // If no such branch exists within the the same common branch assume that full_product_names are
-    // related with each other
-    if corresponding_products.is_empty() {
-        for (left_product_id, right_product_id) in product_tree
-            .get_full_product_names()
-            .iter()
-            .cartesian_product(product_tree.get_full_product_names().iter())
-            .map(|(left_product, right_product)| (left_product.get_product_id(), right_product.get_product_id()))
-        {
-            corresponding_products
-                .entry(left_product_id.to_string())
-                .and_modify(|related_products: &mut HashSet<String>| {
-                    related_products.insert(right_product_id.to_string());
-                })
-                .or_insert(HashSet::from([right_product_id.to_string()]));
+    let mut branch_groups: HashMap<&str, usize> = HashMap::new();
+    if product_branch_mapping.is_empty() {
+        // If no such branch exists assume that all full_product_names are related with each other
+        for product in product_tree.get_full_product_names() {
+            branch_groups.insert(product.get_product_id(), 0);
+        }
+    } else {
+        let mut group_ids: HashMap<&[usize], usize> = HashMap::new();
+        for (&product_id, &product_name_branch) in &product_branch_mapping {
+            let next_id = group_ids.len();
+            let group = *group_ids.entry(product_name_branch).or_insert(next_id);
+            branch_groups.insert(product_id, group);
         }
     }
 
-    for left in product_tree.get_product_paths() {
-        let left_beginning = left.get_beginning_product_reference();
-        let left_context = left.get_subpath_product_references_with_category();
-
-        for right in product_tree.get_product_paths() {
-            let right_beginning = right.get_beginning_product_reference();
-            let right_context = right.get_subpath_product_references_with_category();
-
-            let beginning_products_correspond = corresponding_products
-                .get(left_beginning)
-                .is_some_and(|products| products.contains(right_beginning))
-                || corresponding_products
-                    .get(right_beginning)
-                    .is_some_and(|products| products.contains(left_beginning));
-
-            if beginning_products_correspond && left_context == right_context {
-                corresponding_products
-                    .entry(left.get_full_product_name().get_product_id().to_string())
-                    .or_default()
-                    .insert(right.get_full_product_name().get_product_id().to_string());
-            }
-        }
+    // Product paths with the same context whose beginning products are in the same branch group
+    // correspond. This only depends on the branch groups, not on the iteration order.
+    let mut path_group_ids = HashMap::new();
+    let mut path_groups: HashMap<&str, usize> = HashMap::new();
+    for path in product_tree.get_product_paths() {
+        let Some(&beginning_group) = branch_groups.get(path.get_beginning_product_reference()) else {
+            continue;
+        };
+        let key = (path.get_subpath_product_references_with_category(), beginning_group);
+        let next_id = path_group_ids.len();
+        let group = *path_group_ids.entry(key).or_insert(next_id);
+        path_groups.insert(path.get_full_product_name().get_product_id(), group);
     }
 
     // For a product path including the installed_with relationship the product path leading to but
     // not including the relationship is a corresponding product. Such product path could also be
     // just the product identified by beginning_product_reference if the first subpath element has
     // the category installed_with
-    let product_path_graph = build_installed_with_graph(product_tree.get_product_paths());
-    for product_id in product_path_graph.keys() {
-        corresponding_products
-            .entry(product_id.to_string())
-            .and_modify(|related_products: &mut HashSet<String>| {
-                related_products.extend(
-                    walk_product_path(product_id, &product_path_graph)
-                        .iter()
-                        .map(|step| step.to_string()),
-                )
-            })
-            .or_insert(
-                walk_product_path(product_id, &product_path_graph)
-                    .iter()
-                    .map(|step| step.to_string())
-                    .collect(),
-            );
-    }
+    let installed_with_graph = build_installed_with_graph(product_tree.get_product_paths());
 
-    Some(corresponding_products)
+    Some(CorrespondingProducts {
+        branch_groups,
+        path_groups,
+        installed_with_graph,
+    })
 }
 
 /// 6.1.27.13 Corresponding Affected Products
@@ -296,16 +309,9 @@ pub fn test_6_1_27_13_corresponding_affected_products(doc: &impl CsafTrait) -> R
     };
 
     for (vulnerability_idx, fixed_products, affected_products) in vulnerability_related_products {
+        let lookup = corresponding_products.affected_lookup(affected_products);
         for fixed_product in fixed_products {
-            let related_products = if let Some(related_product) = corresponding_products.get(fixed_product) {
-                related_product
-            } else {
-                &HashSet::new()
-            };
-            if !affected_products
-                .iter()
-                .any(|affected_product| related_products.contains(&affected_product.to_string()))
-            {
+            if !corresponding_products.has_corresponding_affected(fixed_product, &lookup) {
                 findings.push(create_missing_corresponding_affected_products_error(
                     vulnerability_idx,
                     fixed_product,
@@ -366,8 +372,6 @@ mod tests {
             case_02: two_vulnerabilities_one_without_fixed_products_one_with_fixed_products_but_no_affected_products
                 .clone(),
             case_03: two_vulnerabilities_one_without_fixed_products_one_with_fixed_products_but_no_affected_products,
-            // TODO: Clarify why this test case if failing, when case 14 has the same content
-            // besides a second vulnerability with another set of affected/fixed product version
             case_04: missing_cross_product_of_affected_and_fixed_product,
             case_11: Ok(()),
             case_12: Ok(()),

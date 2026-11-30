@@ -127,7 +127,13 @@ pub trait JsonPointerSegment {
 impl JsonPointerSegment for &str {
     fn append_to(&self, buf: &mut String) {
         buf.push('/');
-        buf.push_str(self);
+        for ch in self.chars() {
+            match ch {
+                '~' => buf.push_str("~0"),
+                '/' => buf.push_str("~1"),
+                _ => buf.push(ch),
+            }
+        }
     }
 }
 

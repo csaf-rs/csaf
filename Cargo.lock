@@ -3657,9 +3657,9 @@ dependencies = [
 
 [[package]]
 name = "vers-rs"
-version = "0.2.0"
+version = "0.3.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "33c8eb9409cf2f8fed1ce1ddcbcfa35c23e1499a6c7a7c4c9148b97ef7bf1905"
+checksum = "8d47e74e62ea6565b2d8aeb2d9f7f0ab35745c6034b62f39e1d415ca38a5102a"
 dependencies = [
  "debversion",
  "derive_more",
@@ -3667,6 +3667,7 @@ dependencies = [
  "semver",
  "serde",
  "serde_json",
+ "strum",
  "thiserror 2.0.21",
 ]
 

@@ -15,8 +15,8 @@ fn create_confirmation_before_action_warning(
 ) -> TestFinding {
     TestFinding::Warning(TestFindingData {
         message: format!(
-            "Confirmation action '{action_id}' has date '{action_date}', which is earlier than the date \
-             '{newest_ref_date}' of the referenced action '{newest_ref_id}'"
+            "Confirmation action `{action_id}` has date `{action_date}`, which is earlier than the date \
+             `{newest_ref_date}` of the referenced action `{newest_ref_id}`"
         ),
         instance_path: format!("/document/involvement/actions/{action_index}/date"),
     })

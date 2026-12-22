@@ -197,9 +197,8 @@ impl Validatable for CommonSecurityAdvisoryFramework {
                 "6.2.21", "6.2.33",
             ]),
             Ok(Preset::ConsistentDateTimes) => Ok(vec![
-                "6.1.37", "6.1.45", "6.1.49", "6.1.51", "6.1.52", "6.1.53",
-                "6.1.62",
-                // TODO #1347 "6.2.56.1"
+                "6.1.37", "6.1.45", "6.1.49", "6.1.51", "6.1.52", "6.1.53", "6.1.62",
+                "6.2.56.1",
                 // TODO #1351 "6.2.56.5"
             ]),
             Ok(Preset::Ssvc) => Ok(vec![
@@ -476,7 +475,7 @@ impl Validatable for CommonSecurityAdvisoryFramework {
                 "6.2.54.3" => None, //Some(ValidatorForTest6_2_54_3.validate(self)),
                 "6.2.54.4" => None, //Some(ValidatorForTest6_2_54_4.validate(self)),
                 "6.2.55" => None,   //Some(ValidatorForTest6_2_55.validate(self)),
-                "6.2.56.1" => None, //Some(ValidatorForTest6_2_56_1.validate(self)),
+                "6.2.56.1" => Some(ValidatorForTest6_2_56_1.validate(self)),
                 "6.2.56.2" => Some(ValidatorForTest6_2_56_2.validate(self)),
                 "6.2.56.3" => Some(ValidatorForTest6_2_56_3.validate(self)),
                 "6.2.56.4" => None, //Some(ValidatorForTest6_2_56_4.validate(self)),

@@ -1333,6 +1333,16 @@
           "valid": true
         }
       ]
+    },
+    {
+      "id": "6.3.21.3",
+      "group": "informative",
+      "failures": [
+        {
+          "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s02.json",
+          "valid": true
+        }
+      ]
     }
   ]
 }

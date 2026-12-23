@@ -3487,7 +3487,9 @@ crate::macros::define_csaf_test!(
     doc_type : crate ::schema::csaf2_1::schema::CommonSecurityAdvisoryFramework, version
     : "V2_1", cases : [(case_01, "01",
     "../oasis-csaf/csaf_2.1/test/validator/data/informative/oasis_csaf_tc-csaf_2_1-2024-6-3-21-03-01.json",
-    "informative/oasis_csaf_tc-csaf_2_1-2024-6-3-21-03-01.json"), (case_11, "11",
+    "informative/oasis_csaf_tc-csaf_2_1-2024-6-3-21-03-01.json"), (case_s02, "s02",
+    "../type-generator/assets/tests/csaf_2.1/informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s02.json",
+    "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s02.json"), (case_11, "11",
     "../oasis-csaf/csaf_2.1/test/validator/data/informative/oasis_csaf_tc-csaf_2_1-2024-6-3-21-03-11.json",
     "informative/oasis_csaf_tc-csaf_2_1-2024-6-3-21-03-11.json")]
 );

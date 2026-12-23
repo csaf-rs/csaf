@@ -34,6 +34,7 @@ mod tests {
 
     #[test]
     fn test_test_6_3_21_3() {
+        // Case 01: extension at document level
         // Case 11: extension at root level, but none at document level
         TESTS_2_1.test_6_3_21_3.expect(ExpectedResults {
             case_01: Err(vec![DOCUMENT_EXTENSION_INFO.clone()]),

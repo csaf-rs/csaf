@@ -1,5 +1,6 @@
-use crate::csaf_traits::{CsafTrait, DocumentTrait};
 use crate::validation::{TestFinding, TestFindingData};
+use crate::validations::utils::raw_json_value_helper::get_json_presence;
+use serde_json::Value;
 use std::sync::LazyLock;
 
 static DOCUMENT_EXTENSION_INFO: LazyLock<TestFinding> = LazyLock::new(|| {
@@ -12,15 +13,18 @@ static DOCUMENT_EXTENSION_INFO: LazyLock<TestFinding> = LazyLock::new(|| {
 /// 6.3.21.3 Usage of Extension at Document Level
 ///
 /// It SHALL be tested that the element `$.document.x_extensions` does not exist.
-pub fn test_6_3_21_3_usage_of_extension_at_document_level(doc: &impl CsafTrait) -> Result<(), Vec<TestFinding>> {
-    if doc.get_document().get_extensions().is_some() {
+///
+/// This test operates on the raw JSON, so that the presence of the element is detected regardless
+/// of its value, including values that are schema violations (`null`, empty string, empty object, empty array).
+pub fn test_6_3_21_3_usage_of_extension_at_document_level(json: &Value) -> Result<(), Vec<TestFinding>> {
+    if get_json_presence("/document/x_extensions", json).is_present() {
         Err(vec![DOCUMENT_EXTENSION_INFO.clone()])
     } else {
         Ok(())
     }
 }
 
-crate::test_validation::impl_validator!(
+crate::test_validation::impl_raw_json_validator!(
     csaf2_1,
     ValidatorForTest6_3_21_3,
     test_6_3_21_3_usage_of_extension_at_document_level

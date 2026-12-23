@@ -1342,6 +1342,12 @@
           "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s02.json",
           "valid": true
         }
+      ],
+      "valid": [
+        {
+          "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s11.json",
+          "valid": true
+        }
       ]
     }
   ]

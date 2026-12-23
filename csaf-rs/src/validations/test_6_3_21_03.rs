@@ -37,10 +37,13 @@ mod tests {
         // Case 01: extension at document level
         // Case S02: extensions at document level and root level, only the document level is relevant
         // Case 11: extension at root level, but none at document level
+        // Case S11: extensions at every other place (root, product tree branches, full product names,
+        //           product paths, vulnerabilities, vulnerability metrics), but not at document level
         TESTS_2_1.test_6_3_21_3.expect(ExpectedResults {
             case_01: Err(vec![DOCUMENT_EXTENSION_INFO.clone()]),
             case_s02: Err(vec![DOCUMENT_EXTENSION_INFO.clone()]),
             case_11: Ok(()),
+            case_s11: Ok(()),
         });
     }
 }

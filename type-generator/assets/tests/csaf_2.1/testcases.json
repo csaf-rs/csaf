@@ -1339,8 +1339,24 @@
       "group": "informative",
       "failures": [
         {
-          "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s02.json",
+          "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s01.json",
           "valid": true
+        },
+        {
+          "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s02.json",
+          "valid": false
+        },
+        {
+          "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s03.json",
+          "valid": false
+        },
+        {
+          "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s04.json",
+          "valid": false
+        },
+        {
+          "name": "informative/csaf-rs_csaf-csaf_2_1-6-3-21-03-s05.json",
+          "valid": false
         }
       ],
       "valid": [

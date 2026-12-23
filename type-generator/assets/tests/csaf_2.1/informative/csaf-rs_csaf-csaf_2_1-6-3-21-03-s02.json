@@ -13,10 +13,10 @@
       "name": "CSAF-RS Test Files",
       "namespace": "https://github.com/csaf-rs/csaf/tree/main/type-generator/assets/tests"
     },
-    "title": "Informative Test: Usage of Extension at Document Level (failing supplementary example 1: extensions at document and root level)",
+    "title": "Informative Test: Usage of Extension at Document Level (failing supplementary example 2: x_extensions is null (schema invalid))",
     "tracking": {
       "current_release_date": "2024-01-24T10:00:00.000Z",
-      "id": "CSAF-RS_CSAF-CSAF_2_1-6-3-21-03-S01",
+      "id": "CSAF-RS_CSAF-CSAF_2_1-6-3-21-03-S02",
       "initial_release_date": "2024-01-24T10:00:00.000Z",
       "revision_history": [
         {
@@ -28,25 +28,6 @@
       "status": "final",
       "version": "1"
     },
-    "x_extensions": [
-      {
-        "$schema": "https://raw.githubusercontent.com/oasis-tcs/csaf/refs/heads/master/csaf_2.1/test/extension/data/valid/documentation-11/documentation-11-content_1.0.0.json",
-        "category": "supplementary",
-        "content": {
-          "documentation": "This extension is for documentation and test purposed only. It is valid. It is not allowed to be used in a production CSAF."
-        },
-        "critical": false
-      }
-    ]
-  },
-  "x_extensions": [
-    {
-      "$schema": "https://raw.githubusercontent.com/oasis-tcs/csaf/refs/heads/master/csaf_2.1/test/extension/data/valid/documentation-11/documentation-11-content_1.0.0.json",
-      "category": "supplementary",
-      "content": {
-        "documentation": "This extension is for documentation and test purposed only. It is valid. It is not allowed to be used in a production CSAF."
-      },
-      "critical": false
-    }
-  ]
+    "x_extensions": null
+  }
 }

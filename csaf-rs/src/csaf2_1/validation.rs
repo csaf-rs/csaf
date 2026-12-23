@@ -511,7 +511,13 @@ impl Validatable for CommonSecurityAdvisoryFramework {
                 "6.3.20" => Some(ValidatorForTest6_3_20.validate(self)),
                 "6.3.21.1" => Some(ValidatorForTest6_3_21_1.validate(self)),
                 "6.3.21.2" => None, // Some(ValidatorForTest6_3_21_2.validate(self)),
-                "6.3.21.3" => Some(ValidatorForTest6_3_21_3.validate(self)),
+                "6.3.21.3" => {
+                    // see below in RawValidatable
+                    return TestResult {
+                        test_id: test_id.to_string(),
+                        status: TestResultStatus::Skipped,
+                    };
+                },
                 "6.3.21.4" => Some(ValidatorForTest6_3_21_4.validate(self)),
                 "6.3.21.5" => Some(ValidatorForTest6_3_21_5.validate(self)),
                 "6.3.21.6" => Some(ValidatorForTest6_3_21_6.validate(self)),
@@ -548,6 +554,7 @@ impl RawValidatable for RawDocument<CommonSecurityAdvisoryFramework> {
                 "6.2.39.4" => Some(ValidatorForTest6_2_39_4.validate(self)),
                 "6.2.43" => Some(ValidatorForTest6_2_43.validate(self)),
                 "6.3.3" => Some(ValidatorForTest6_3_3.validate(self)),
+                "6.3.21.3" => Some(ValidatorForTest6_3_21_3.validate(self)),
                 _ => None,
             },
         )

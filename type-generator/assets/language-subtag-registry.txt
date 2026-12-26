@@ -1,4 +1,4 @@
-File-Date: 2026-11-30
+File-Date: 2026-12-19
 %%
 Type: language
 Subtag: aa
@@ -47917,6 +47917,12 @@ Description: The Balanka dialect of Anii
 Added: 2014-02-15
 Prefix: blo
 Comments: Balanka is one of 19 Anii dialects.
+%%
+Type: variant
+Subtag: barese
+Description: Barese dialect of Bari
+Added: 2026-12-19
+Prefix: nap
 %%
 Type: variant
 Subtag: barla

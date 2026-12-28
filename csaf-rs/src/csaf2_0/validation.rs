@@ -1,5 +1,6 @@
 use std::collections::HashSet;
 use std::fmt::Display;
+use std::str::FromStr;
 use std::sync::OnceLock;
 
 use crate::csaf::raw::{RawDocument, RawValidatable};
@@ -76,10 +77,10 @@ impl Display for Preset {
     }
 }
 
-impl TryFrom<&str> for Preset {
-    type Error = CsafError;
+impl FromStr for Preset {
+    type Err = CsafError;
 
-    fn try_from(value: &str) -> Result<Self, Self::Error> {
+    fn from_str(value: &str) -> Result<Self, Self::Err> {
         match value {
             PRESET_NAME_SCHEMA => Ok(Preset::Schema),
             PRESET_NAME_MANDATORY => Ok(Preset::Mandatory),
@@ -126,7 +127,7 @@ impl Validatable for CommonSecurityAdvisoryFramework {
     }
 
     fn tests_in_preset(preset: &str) -> Result<Vec<&'static str>, CsafError> {
-        match Preset::try_from(preset) {
+        match preset.parse::<Preset>() {
             Ok(Preset::Schema) => Ok(vec![Preset::Schema.as_str()]),
             Ok(Preset::Mandatory) => Ok(mandatory_tests()),
             Ok(Preset::Optional) => Ok(recommended_tests()),

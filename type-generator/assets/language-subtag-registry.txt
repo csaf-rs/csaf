@@ -1,4 +1,4 @@
-File-Date: 2026-11-30
+File-Date: 2026-12-29
 %%
 Type: language
 Subtag: aa
@@ -47919,6 +47919,12 @@ Prefix: blo
 Comments: Balanka is one of 19 Anii dialects.
 %%
 Type: variant
+Subtag: barese
+Description: Barese dialect of Bari
+Added: 2026-12-19
+Prefix: nap
+%%
+Type: variant
 Subtag: barla
 Description: The Barlavento dialect group of Kabuverdianu
 Prefix: kea
@@ -48439,6 +48445,15 @@ Description: Revised Volapük
 Description: Modern Volapük
 Added: 2012-01-28
 Prefix: vo
+%%
+Type: variant
+Subtag: oecher
+Description: Aachen dialect
+Description: Öcher Platt
+Added: 2026-12-24
+Prefix: ksh
+Comments: Ripuarian dialect spoken in and around the city of Aachen,
+  Germany.
 %%
 Type: variant
 Subtag: osojs

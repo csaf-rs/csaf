@@ -1,0 +1,157 @@
+{
+  "$schema": "https://docs.oasis-open.org/csaf/csaf/v2.1/schema/csaf.json",
+  "document": {
+    "category": "csaf_base",
+    "csaf_version": "2.1",
+    "distribution": {
+      "tlp": {
+        "label": "CLEAR"
+      }
+    },
+    "publisher": {
+      "category": "other",
+      "name": "CSAF-RS Test Files",
+      "namespace": "https://github.com/csaf-rs/csaf/tree/main/type-generator/assets/tests"
+    },
+    "title": "Informative Test: Usage of Extension at Document Level (valid supplementary example S11: extensions at everywhere except document level)",
+    "tracking": {
+      "current_release_date": "2024-01-24T10:00:00.000Z",
+      "id": "CSAF-RS_CSAF-CSAF_2_1-6-3-21-03-S11",
+      "initial_release_date": "2024-01-24T10:00:00.000Z",
+      "revision_history": [
+        {
+          "date": "2024-01-24T10:00:00.000Z",
+          "number": "1",
+          "summary": "Initial version."
+        }
+      ],
+      "status": "final",
+      "version": "1"
+    }
+  },
+  "x_extensions": [
+    {
+      "$schema": "https://raw.githubusercontent.com/oasis-tcs/csaf/refs/heads/master/csaf_2.1/test/extension/data/valid/documentation-11/documentation-11-content_1.0.0.json",
+      "category": "supplementary",
+      "content": {
+        "documentation": "This extension is for documentation and test purposed only. It is valid. It is not allowed to be used in a production CSAF."
+      },
+      "critical": false
+    }
+  ],
+  "product_tree": {
+    "branches": [
+      {
+        "category": "vendor",
+        "name": "Example Company",
+        "branches": [
+          {
+            "category": "product_name",
+            "name": "Product A",
+            "branches": [
+              {
+                "category": "product_version",
+                "name": "17.4",
+                "product": {
+                  "name": "Example Company Product A 17.4",
+                  "product_id": "CSAFPID-0001",
+                  "x_extensions": [
+                    {
+                      "$schema": "https://raw.githubusercontent.com/oasis-tcs/csaf/refs/heads/master/csaf_2.1/test/extension/data/valid/documentation-11/documentation-11-content_1.0.0.json",
+                      "category": "supplementary",
+                      "content": {
+                        "documentation": "This extension is for documentation and test purposed only. It is valid. It is not allowed to be used in a production CSAF."
+                      },
+                      "critical": false
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "full_product_names": [
+      {
+        "name": "Product B",
+        "product_id": "CSAFPID-0002",
+        "x_extensions": [
+          {
+            "$schema": "https://raw.githubusercontent.com/oasis-tcs/csaf/refs/heads/master/csaf_2.1/test/extension/data/valid/documentation-11/documentation-11-content_1.0.0.json",
+            "category": "supplementary",
+            "content": {
+              "documentation": "This extension is for documentation and test purposed only. It is valid. It is not allowed to be used in a production CSAF."
+            },
+            "critical": false
+          }
+        ]
+      }
+    ],
+    "product_paths": [
+      {
+        "beginning_product_reference": "CSAFPID-0001",
+        "full_product_name": {
+          "name": "Example Company Product A 17.4 installed on Product B",
+          "product_id": "CSAFPID-0004",
+          "x_extensions": [
+            {
+              "$schema": "https://raw.githubusercontent.com/oasis-tcs/csaf/refs/heads/master/csaf_2.1/test/extension/data/valid/documentation-11/documentation-11-content_1.0.0.json",
+              "category": "supplementary",
+              "content": {
+                "documentation": "This extension is for documentation and test purposed only. It is valid. It is not allowed to be used in a production CSAF."
+              },
+              "critical": false
+            }
+          ]
+        },
+        "subpaths": [
+          {
+            "category": "installed_on",
+            "next_product_reference": "CSAFPID-0002"
+          }
+        ]
+      }
+    ]
+  },
+  "vulnerabilities": [
+    {
+      "notes": [
+        {
+          "category": "other",
+          "text": "A vulnerability with extensions.",
+          "title": "Summary of the test"
+        }
+      ],
+      "x_extensions": [
+        {
+          "$schema": "https://raw.githubusercontent.com/oasis-tcs/csaf/refs/heads/master/csaf_2.1/test/extension/data/valid/documentation-11/documentation-11-content_1.0.0.json",
+          "category": "supplementary",
+          "content": {
+            "documentation": "This extension is for documentation and test purposed only. It is valid. It is not allowed to be used in a production CSAF."
+          },
+          "critical": false
+        }
+      ],
+      "metrics": [
+        {
+          "content": {
+            "x_extensions": [
+              {
+                "$schema": "https://raw.githubusercontent.com/oasis-tcs/csaf/refs/heads/master/csaf_2.1/test/extension/data/valid/documentation-11/documentation-11-content_1.0.0.json",
+                "category": "supplementary",
+                "content": {
+                  "documentation": "This extension is for documentation and test purposed only. It is valid. It is not allowed to be used in a production CSAF."
+                },
+                "critical": false
+              }
+            ]
+          },
+          "products": [
+            "CSAFPID-0001"
+          ]
+        }
+      ]
+    }
+  ]
+}
